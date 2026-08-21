@@ -1,0 +1,12 @@
+[samfaipath] build FASTA index...
+[M::mm_idx_gen::1.097*1.00] collected minimizers
+[M::mm_idx_gen::1.244*1.59] sorted minimizers
+[M::main::1.244*1.59] loaded/built the index for 107 target sequence(s)
+[M::mm_mapopt_update::1.334*1.54] mid_occ = 14
+[M::mm_idx_stat] kmer size: 17; skip: 10; is_hpc: 0; #seq: 107
+[M::mm_idx_stat::1.391*1.52] distinct minimizers: 3875706 (96.70% are singletons); average occurrences: 1.059; average spacing: 5.452; total length: 22384624
+[M::worker_pipeline::25.191*4.69] mapped 16154 sequences
+[M::main] Version: 2.24-r1155-dirty
+[M::main] CMD: flye-minimap2 -x map-ont -t 8 -k 17 -a -p 0.5 -N 10 --sam-hit-only -L -K 1G -z 1000 -Q --secondary-seq -I 64G /home/jd131354/marine-genomics/Workshop3_metasm/flye/mock/00-assembly/draft_assembly.fasta /home/jd131354/marine-genomics/Workshop3_metasm/raw_data/raw_reads.fastq.gz
+[M::main] Real time: 25.209 sec; CPU: 118.094 sec; Peak RSS: 2.161 GB
+[bam_sort_core] merging from 0 files and 4 in-memory blocks...

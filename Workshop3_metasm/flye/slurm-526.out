@@ -1,0 +1,66 @@
+Starting flye in /home/jd131354/marine-genomics/Workshop3_metasm/flye at Wed 15 Jul 2026 01:00:07 UTC
+[2026-07-15 01:00:08] INFO: Starting Flye 2.9.6-b1802
+[2026-07-15 01:00:08] INFO: >>>STAGE: configure
+[2026-07-15 01:00:08] INFO: Configuring run
+[2026-07-15 01:00:13] INFO: Total read length: 242523551
+[2026-07-15 01:00:13] INFO: Reads N50/N90: 22636 / 8024
+[2026-07-15 01:00:13] INFO: Minimum overlap set to 8000
+[2026-07-15 01:00:13] INFO: >>>STAGE: assembly
+[2026-07-15 01:00:13] INFO: Assembling disjointigs
+[2026-07-15 01:00:13] INFO: Reading sequences
+[2026-07-15 01:00:17] INFO: Building minimizer index
+[2026-07-15 01:00:17] INFO: Pre-calculating index storage
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-07-15 01:00:25] INFO: Filling index
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-07-15 01:00:44] INFO: Extending reads
+[2026-07-15 01:02:46] INFO: Overlap-based coverage: 11
+[2026-07-15 01:02:46] INFO: Median overlap divergence: 0.0863399
+0% 10% 50% 70% 80% 90% 100% 
+[2026-07-15 01:04:03] INFO: Assembled 110 disjointigs
+[2026-07-15 01:04:03] INFO: Generating sequence
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-07-15 01:04:08] INFO: Filtering contained disjointigs
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-07-15 01:04:14] INFO: Contained seqs: 3
+[2026-07-15 01:04:14] INFO: >>>STAGE: consensus
+[2026-07-15 01:04:14] INFO: Running Minimap2
+[2026-07-15 01:04:42] INFO: Computing consensus
+[2026-07-15 01:05:16] INFO: Alignment error rate: 0.088145
+[2026-07-15 01:05:16] INFO: >>>STAGE: repeat
+[2026-07-15 01:05:16] INFO: Building and resolving repeat graph
+[2026-07-15 01:05:16] INFO: Parsing disjointigs
+[2026-07-15 01:05:17] INFO: Building repeat graph
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-07-15 01:05:28] INFO: Median overlap divergence: 0.147786
+[2026-07-15 01:05:28] INFO: Parsing reads
+[2026-07-15 01:05:31] INFO: Aligning reads to the graph
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-07-15 01:05:57] INFO: Aligned read sequence: 202303444 / 218418063 (0.926221)
+[2026-07-15 01:05:57] INFO: Median overlap divergence: 0.0457973
+[2026-07-15 01:05:57] INFO: Mean edge coverage: 9
+[2026-07-15 01:05:57] INFO: Simplifying the graph
+[2026-07-15 01:05:58] INFO: >>>STAGE: contigger
+[2026-07-15 01:05:58] INFO: Generating contigs
+[2026-07-15 01:05:58] INFO: Reading sequences
+[2026-07-15 01:06:03] INFO: Generated 43 contigs
+[2026-07-15 01:06:03] INFO: Added 0 scaffold connections
+[2026-07-15 01:06:03] INFO: >>>STAGE: polishing
+[2026-07-15 01:06:03] INFO: Polishing genome (1/1)
+[2026-07-15 01:06:03] INFO: Running minimap2
+[2026-07-15 01:06:24] INFO: Separating alignment into bubbles
+[2026-07-15 01:07:11] INFO: Alignment error rate: 0.057248
+[2026-07-15 01:07:11] INFO: Correcting bubbles
+0% 10% 20% 30% 40% 50% 60% 70% 80% 90% 100% 
+[2026-07-15 01:08:41] INFO: >>>STAGE: finalize
+[2026-07-15 01:08:42] INFO: Assembly statistics:
+
+	Total length:	18271711
+	Fragments:	41
+	Fragments N50:	1866219
+	Largest frg:	4681059
+	Scaffolds:	0
+	Mean coverage:	12
+
+[2026-07-15 01:08:42] INFO: Final assembly: /home/jd131354/marine-genomics/Workshop3_metasm/flye/mock/assembly.fasta
+Finished flye in /home/jd131354/marine-genomics/Workshop3_metasm/flye at Wed 15 Jul 2026 01:08:42 UTC
